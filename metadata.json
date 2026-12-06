@@ -1,0 +1,6 @@
+{
+  "name": "NurtureCam Monitor",
+  "description": "Interactive Baby & Pet Monitor Android app preview with CameraX foreground service simulation, MediaStore gallery, and Kotlin source files.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
